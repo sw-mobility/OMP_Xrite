@@ -1,4 +1,4 @@
-SUMMARY = "Minimal bootable & flashable image for MXC"
+SUMMARY = "Boot and storage utilities for MXC images"
 LICENSE = "MIT"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
@@ -15,16 +15,8 @@ BOOT_PACKAGES = " \
 	pv \
 "
 
-FOTA_PACKAGES = " \
-    btrfs-tools \
-    zstd \
-    parted \
-    u-boot-tools \
-    libubootenv \
-"
 RDEPENDS:${PN} += "\
     ${BOOT_PACKAGES} \
-    ${FOTA_PACKAGES} \
 "
 
 ERROR_QA:remove = "version-going-backwards"
