@@ -4,6 +4,7 @@ SRC_URI += " \
     file://uboot-k3-j721e-common-proc-board-u-boot.dtsi.patch \
     file://uboot-k3-j721e-common-proc-board.dts.patch \
     file://uboot-k3-j721e-ddr-evm-lp4-4266.dtsi.patch \
+    file://u-boot-watchdog.cfg \
 "
 
 IS_XEN  = "${@bb.utils.contains('DISTRO_FEATURES','xen','1','0',d)}"
