@@ -1,0 +1,16 @@
+bitbake -c update_crates python3-safetensors
+
+python3-safetensors-crates.inc 파일에 source의 Cargo.lock 을 읽어서 아래와 같이 내용을 채우는 역할을 수행.
+매 컴파일 시 마다 할필요 없고, 처음 레시피 생성 할 때만 하면 된다.
+
+SRC_URI += " \
+    crate://crates.io/autocfg/... \
+    crate://crates.io/bitflags/... \
+    crate://crates.io/cfg-if/... \
+    crate://crates.io/libc/... \
+    crate://crates.io/memmap2/... \
+    crate://crates.io/pyo3/... \
+    crate://crates.io/serde/... \
+    crate://crates.io/serde_json/... \
+    ...
+"
