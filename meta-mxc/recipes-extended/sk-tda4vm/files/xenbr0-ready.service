@@ -1,0 +1,13 @@
+[Unit]
+Description=Wait for Xen bridge xenbr0
+Requires=systemd-networkd.service
+After=systemd-networkd.service
+Before=xendomains.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --interface=xenbr0:no-carrier --timeout=30
+RemainAfterExit=yes
+
+[Install]
+RequiredBy=xendomains.service

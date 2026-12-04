@@ -1,0 +1,11 @@
+[Match]
+Name=xenbr0
+ 
+[Link]
+RequiredForOnline=no-carrier
+
+[Network]
+ConfigureWithoutCarrier=yes
+
+[Network]
+Address=192.168.100.1/24
