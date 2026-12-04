@@ -1,0 +1,7 @@
+# short-description: Create a fixed size SD card image with 2 partitions
+# long-description: Creates a partitioned SD card image for TI platforms.
+# Boot files are located in the first vfat partition with extra reserved space.
+
+part /boot --source bootimg-partition --ondisk mmcblk0 --fstype=vfat --label BOOT --active --align 1024 --fixed-size 256M --use-uuid
+part / --source rawcopy --sourceparams="file=${IMGDEPLOYDIR}/mxc-sk-dom0-j721e-sk.rootfs.ext4" --ondisk mmcblk0 --fstype=ext4 --label dom0_rootfs --align 1024 --fixed-size 10G --use-uuid
+part / --source rawcopy --sourceparams="file=mxc-sk-domu-j721e-sk.rootfs.ext4" --ondisk mmcblk0 --fstype=ext4 --label domU_rootfs --align 1024 --use-uuid

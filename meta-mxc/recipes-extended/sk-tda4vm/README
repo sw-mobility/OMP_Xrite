@@ -1,0 +1,6 @@
+To build XEN Image for SK-TDA4VM board, run this command
+
+$ MACHINE=j721e-sk bitbake mxc-sk-dom0-image
+
+To write imgae into SD Card, run this command after change the disk device file name from sdX to sdc, for example.
+$ sudo bmaptool copy --bmap build/deploy-ti/images/j721e-sk/mxc-sk-dom0-j721e-sk.rootfs.wic.bmap build/deploy-ti/images/j721e-sk/mxc-sk-dom0-j721e-sk.rootfs.wic.xz /dev/sdX
