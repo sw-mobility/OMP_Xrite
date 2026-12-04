@@ -1,0 +1,2 @@
+
+SRC_URI[freetype.sha256sum] = "6dc9ebe2dd8946380e42aae6811af6566f971b1684e9221b4f5af74e1e47a126"
