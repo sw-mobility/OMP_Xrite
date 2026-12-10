@@ -1,0 +1,18 @@
+{
+  "lidar": {
+    "device_ip": "192.168.1.10",
+    "local_ip": "192.168.1.15",
+    "port": 2000,
+    "control_timeout_s": 2.0
+  },
+  "roi": {
+    "corners": [[70, 35], [120, 35], [120, 45], [70, 45]]
+  },
+  "publish_period_ms": 50,
+  "stale_timeout_ms": 250,
+  "rpc_timeout_ms": 40,
+  "min_valid_count": 1,
+  "min_valid_ratio": 0.0,
+  "broker_endpoint": "127.0.0.1:55556",
+  "calibration_file": null
+}
