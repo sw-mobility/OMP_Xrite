@@ -21,11 +21,8 @@ PYTHON_PACKAGES = " \
     python3-scipy \
     python3-pillow \
     python3-sympy \
-    torch \
-    torch-libgomp \
-    torchaudio \
-    torchvision \
-    torchvision-sublib \
+    python3-pytorch \
+    python3-torchvision \
 "
 
 RDEPENDS:${PN} += "\
