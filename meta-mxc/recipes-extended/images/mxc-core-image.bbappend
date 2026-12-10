@@ -2,6 +2,7 @@
 require ${@bb.utils.contains('DISTRO_FEATURES', 'xen', 'mxc-image-xen.inc', '', d)}
 
 IMAGE_INSTALL:append = " packagegroup-mxc-edgeai packagegroup-mxc-python"
+IMAGE_INSTALL:append:j721e = " mlx80-vss mlx80-databroker"
 
 IMAGE_INSTALL:append = "${@bb.utils.contains('DISTRO_FEATURES', 'xen', ' xen-examples-default ', '', d)}"
 IMAGE_INSTALL:append = "${@bb.utils.contains('DISTRO_FEATURES', 'xen', ' systemd-can2vm ', '', d)}"
