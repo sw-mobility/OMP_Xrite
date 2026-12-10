@@ -1,0 +1,15 @@
+Set SO_REUSEADDR before binding the gRPC listener so a stopped broker
+can reopen its TCP port while previous connections are in TIME_WAIT.
+
+Upstream-Status: Pending
+
+--- a/databroker/src/grpc/server.rs
++++ b/databroker/src/grpc/server.rs
+@@ -117,6 +117,7 @@
+     let socket_addr = addr.into();
+     let socket = Socket::new(Domain::IPV4, Type::STREAM, Some(Protocol::TCP))?;
+ 
++    socket.set_reuse_address(true)?;
+     socket.set_linger(None)?;
+     socket.set_nonblocking(true)?;
+ 
