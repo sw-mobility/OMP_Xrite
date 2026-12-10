@@ -1,6 +1,8 @@
 # OMP_Xrite
 Yocto-based Platform SW. <br>
 
+See the [third-party notices for the VSS catalogs and SOSLAB ML-X SDK](meta-mxc/THIRD_PARTY_NOTICES.md).
+
 Target H/W for this repository is Texas Instruments <b>TDA4VM</b> based custom boards. <br>
 To run this layer, the yocto recipes from TI are required. Please follow below instructions to apply this layer into TI Yocto SDK.
 

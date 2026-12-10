@@ -1,0 +1,15 @@
+COVESA Vehicle Signal Specification 4.0
+
+The vss_4.0.json catalog is derived from COVESA's vss_rel_4.0.json.
+It omits the uuid field from each upstream node. The modified JSON is
+distributed in source form under the Mozilla Public License 2.0.
+The full license text is in the MPL-2.0 file alongside this notice.
+
+Upstream release:
+https://github.com/COVESA/vehicle_signal_specification/releases/tag/v4.0
+
+Bundled source in this repository:
+meta-mxc/recipes-connectivity/kuksa/files/config/vss_4.0.json
+
+Installed source on the target:
+/etc/kuksa/vss_4.0.json

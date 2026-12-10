@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+# See LICENSE.SOSLAB and COPYING.GPL3 in this directory.
+# Modified on 2026-10-28 for single-echo depth and intensity reception,
+# frame assembly, socket waits and reconnection handling.
 """SOSLAB ML-X Python SDK v2.3.2의 Depth/Intensity 수신용 보완 사본.
 
 원본: SOSLAB-github/ML-X_SDK, revision eb28ced7f3ec763872c56372f1e07c38f68ab60a
