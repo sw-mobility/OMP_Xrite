@@ -1,0 +1,34 @@
+{
+  "Vehicle": {
+    "type": "branch",
+    "description": "Vehicle signals.",
+    "children": {
+      "Exterior": {
+        "type": "branch",
+        "description": "Exterior signals.",
+        "children": {
+          "Lidar": {
+            "type": "branch",
+            "description": "Project-specific LiDAR signals, outside the official VSS v6.1 catalog.",
+            "children": {
+              "ROI": {
+                "type": "branch",
+                "description": "The externally supplied four-corner region of interest.",
+                "children": {
+                  "MeanDistance": {
+                    "type": "sensor",
+                    "datatype": "double",
+                    "unit": "m",
+                    "min": 0.0,
+                    "max": 262.143,
+                    "description": "Arithmetic mean of valid ML-X80 ranges inside the ROI, converted from vendor packet millimeters to meters. NotAvailable for absent, invalid or stale frames. This is a project extension, not an official VSS signal."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
